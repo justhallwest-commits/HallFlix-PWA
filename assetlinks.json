@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "net.hallflix.twa",
+        "sha256_cert_fingerprints": ["60:DC:21:30:B9:8B:58:2E:91:7B:37:0A:DF:3B:9A:09:FC:8F:4A:E6:68:82:6C:08:FF:B1:F8:1F:F3:06:9D:21"]
+      }
+    }]
